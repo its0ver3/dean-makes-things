@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building Fireground with 6.3 Astra - Dean</title>
+  <meta name="description" content="The prompts and game architecture I used to test 6.3 Astra on 3D asset design in a firefighter rescue game.">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <main>
+    <p class="back-link"><a href="../../">← Back</a></p>
+
+    <article>
+      <h1>Building Fireground with 6.3 Astra</h1>
+      <p class="publication-date"><time datetime="2026-12-13">December 13, 2026</time></p>
+
+      <p>I wanted to see how well 6.3 Astra could design 3D assets. I built this firefighter rescue game in about seven or eight prompts.</p>
+
+      <figure class="article-figure">
+        <img class="article-image" src="images/walkthrough.gif" width="640" height="360" alt="Walking through the front door, looking left into the burning living room, then continuing down the smoke-filled hallway.">
+      </figure>
+
+      <h2>My prompts, condensed</h2>
+      <ol>
+        <li>Build a realistic game where I rescue someone from a burning house.</li>
+        <li>Start outside. Aim for the atmosphere of Alan Wake.</li>
+        <li>Pick an engine and tools that will run on my Mac.</li>
+        <li>Improve the lighting, character models and rescue gameplay.</li>
+        <li>Keep the HUD minimal.</li>
+        <li>Rig the resident so their limbs hang naturally as I carry them through doors.</li>
+        <li>Check the 3D assets and test the full rescue loop.</li>
+        <li>Make the dining room feel lived in. Improve the textures, smoke and resident’s pose.</li>
+      </ol>
+
+      <h2>Game architecture</h2>
+      <ul>
+        <li><strong>Engine</strong> · Three.js prototype, then Godot 4.8 and GDScript on Apple silicon.</li>
+        <li><strong>Gameplay</strong> · One rescue loop with separate scripts for the scene, resident, audio and HUD.</li>
+        <li><strong>Models</strong> · Procedural house, dining set and firefighter. Poly Haven props and a custom rig for a Mint character.</li>
+        <li><strong>Rendering</strong> · Forward+ on Metal, custom fire and smoke shaders, and nine ImageGen textures.</li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>
