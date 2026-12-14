@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building Sky Keys for my mechanical keyboard - Dean</title>
+  <meta name="description" content="How I used Codex to build a Mac menu bar app that changes the colour of each key on my AULA F99 Pro as I type.">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <main>
+    <p class="back-link"><a href="../../">← Back</a></p>
+
+    <article>
+      <h1>Building Sky Keys for my mechanical keyboard</h1>
+      <p class="publication-date"><time datetime="2026-12-13">December 13, 2026</time></p>
+
+      <p>I have a mechanical keyboard with RGB lighting and thought it’d be a fun little project to see if I could customize it with Codex. I wanted the keys to be sky blue and turn red when I pressed them.</p>
+
+      <p>At some point I might try giving each key a different colour based on how often I use it. I think it’d be fun to see what my keyboard looks like after a week of typing. For now, here’s what I made.</p>
+
+      <figure class="article-figure">
+        <img class="article-image" src="images/sky-keys.gif" width="960" height="540" alt="A 3D render of my AULA F99 Pro typing SKY. Each key dips, glows red and fades back to sky blue.">
+      </figure>
+
+      <h2>My prompts, condensed</h2>
+      <ol>
+        <li>Can we make our own lighting effect for my mechanical keyboard?</li>
+        <li>Make every key sky blue. When I press one, turn it red for three seconds, then slowly fade it back.</li>
+        <li>That looks more purple than sky blue. Can we adjust it?</li>
+        <li>Input Monitoring is already on. Why does the app keep asking for it?</li>
+        <li>When I stop typing, only WASD, Escape and the arrow keys stay lit. Can we fix that?</li>
+      </ol>
+
+      <h2>App architecture</h2>
+      <ul>
+        <li><strong>Mac app</strong> · I can switch between four shades of blue from the menu bar. The app uses Objective-C and AppKit.</li>
+        <li><strong>Keyboard</strong> · The app uses IOKit to detect key presses and send colours to the keyboard over USB.</li>
+        <li><strong>Animation</strong> · Each key gets its own timer. Three seconds of red, then a two-second fade back to blue.</li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>
